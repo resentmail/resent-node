@@ -1,0 +1,63 @@
+{
+  "name": "resent.one",
+  "version": "0.1.8",
+  "description": "The official Node.js SDK for Resent transactional email.",
+  "license": "MIT",
+  "author": "Resent <hello@resent.one>",
+  "homepage": "https://developers.resent.one",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/resentmail/resent-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/resentmail/resent-node/issues"
+  },
+  "keywords": [
+    "resent",
+    "email",
+    "transactional",
+    "smtp",
+    "api",
+    "sdk",
+    "nodejs"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node ./build.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@react-email/render": ">=0.0.16",
+    "react": "^18.0.0 || ^19.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@react-email/render": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
